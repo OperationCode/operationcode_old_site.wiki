@@ -2,6 +2,6 @@
 
 ## Ruby/Rails
 
-## Javscript
+## Javascript
 
 ## Mobile
