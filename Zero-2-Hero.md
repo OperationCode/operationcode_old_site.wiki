@@ -1,0 +1,1 @@
+How to go from a complete newbie (aka...noob) to being able to follow along with live programming tutorials to participate in #Basic Code Training (if there is such a thing).
